@@ -57,6 +57,7 @@ export const CATALOG_PACKAGE_COLUMNS = [
 export const ADDED_ROLE_GRANTS: { roles: string[]; table: string; policy: { actions: string[] } }[] = [
   { roles: ['catalog_viewer', 'product_manager', 'video_maker'], table: 'afa_rates', policy: { actions: ['read'] } },
   { roles: ['ceo'], table: 'ee_attachment', policy: { actions: ['read', 'create', 'update'] } },
+  { roles: ['ceo'], table: 'sld_studio_usage', policy: { actions: ['read', 'create'] } },
 ];
 
 /**
@@ -155,6 +156,9 @@ export const ROLE_TEMPLATES: Record<string, Record<string, TablePolicy>> = {
     },
     ee_attachment: {
       actions: ['read', 'create', 'update'],
+    },
+    sld_studio_usage: {
+      actions: ['read', 'create'],
     },
   },
 };
